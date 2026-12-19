@@ -191,7 +191,6 @@ h1, h2, h3, p { margin-top: 0; }
 .hero h1 > span, .section-heading h2 span, .approach-intro h2 span, .contact-content h2 span {
   color: var(--accent);
 }
-.mobile-break { display: none; }
 .hero-intro { max-width: 440px; margin-bottom: 29px; color: #9ba6a5; font-size: 15px; line-height: 1.85; }
 .hero-actions { display: flex; align-items: center; gap: 24px; }
 .button-primary {
@@ -497,7 +496,6 @@ h1, h2, h3, p { margin-top: 0; }
   .hero { min-height: auto; grid-template-columns: 1fr; gap: 10px; padding-top: 72px; padding-bottom: 85px; }
   .hero-copy { padding-top: 0; }
   .hero h1 { margin-top: 24px; font-size: clamp(48px, 12.5vw, 76px); }
-  .mobile-break { display: initial; }
   .hero-intro { max-width: 440px; font-size: 14px; }
   .hero-proof { margin-top: 32px; }
   .hero-proof span { font-size: 9px; }

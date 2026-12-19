@@ -351,7 +351,7 @@ function App() {
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
             <div className="hero-kicker"><StatusIndicator /><span className="kicker-divider" /> MARINE / SYSTEMS / SOFTWARE</div>
-            <h1>I engineer systems<br />that <span>work in the<br className="mobile-break" /> real world.</span></h1>
+            <h1>Systems that<br />work in the<br /><span>real world.</span></h1>
             <p className="hero-intro">
               From digital switching aboard working boats to Linux infrastructure
               and software, I build across the layers real operations depend on.
