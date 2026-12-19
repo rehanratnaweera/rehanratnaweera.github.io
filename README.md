@@ -1,30 +1,33 @@
 # Rehan Ratnaweera Portfolio
 
-This repository contains the source for Rehan Ratnaweera's public portfolio website: a responsive, single-page site built with plain HTML and CSS.
+This repository contains the source for Rehan Ratnaweera's portfolio: a responsive React site showcasing product engineering, production infrastructure, and applied AI.
 
 The live site is published with GitHub Pages at [rehanratnaweera.github.io](https://rehanratnaweera.github.io).
 
 ## What is included
 
-- A responsive portfolio layout for desktop and mobile screens
-- An introduction and project overview
-- Links to public work, GitHub, LinkedIn, and email
-- Dark theme styling and reduced-motion support
+- Responsive project showcases with custom technical illustrations
+- Scroll-reveal and ambient motion, with reduced-motion support
+- Project details grounded in the accompanying project documentation
+- Contact links and social profiles
 
-Projects that are not yet public are displayed without repository links.
+Projects without public repositories are described without exposing operational details.
 
 ## Run locally
 
-The site has no build step or package dependencies.
+Requires Node.js 20 or newer.
 
 ```bash
-git clone https://github.com/rehanratnaweera/rehanratnaweera.github.io.git
-cd rehanratnaweera.github.io
-python3 -m http.server 8000
+npm ci
+npm run dev
 ```
 
-Then open `http://localhost:8000` in a browser.
+Vite prints the local development URL in the terminal.
 
-## Deployment
+## Build and deployment
 
-GitHub Pages serves the `main` branch from the repository root. Changes pushed to `main` are deployed automatically.
+```bash
+npm run build
+```
+
+GitHub Pages serves the `main` branch from the repository root. The build creates a production bundle in `dist/` and copies the deployable `index.html` and bundled files to the root and `assets/`; commit these generated files along with source changes to publish the update.
