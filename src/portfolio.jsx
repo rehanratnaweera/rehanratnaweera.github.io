@@ -113,7 +113,7 @@ function StatusIndicator() {
   return (
     <span className="availability">
       <span className="availability-dot" aria-hidden="true" />
-      INDEPENDENT BUILDER
+      DUBAI · INDEPENDENT BUILDER
     </span>
   );
 }
@@ -177,18 +177,18 @@ function MarineVisual() {
           d="M46 111h424l-42 33c-12 9-27 14-42 14H134c-27 0-51-13-66-34l-22-13Z"
           fill="url(#hull)"
         />
-        <path d="M155 108V77h173l42 31H155Z" fill="#192b2d" />
-        <path d="m190 81 20-30h87l23 30H190Z" fill="#213839" />
-        <path d="m216 55 8-20h54l15 20h-77Z" fill="#2c4846" />
-        <path d="M74 116h359" stroke="#b9e8d5" strokeOpacity=".6" />
-        <path d="M195 86h118M220 59h54" stroke="#84b4a3" strokeOpacity=".65" />
+        <path d="M155 108V77h173l42 31H155Z" fill="#152b3c" />
+        <path d="m190 81 20-30h87l23 30H190Z" fill="#1d3b52" />
+        <path d="m216 55 8-20h54l15 20h-77Z" fill="#28536d" />
+        <path d="M74 116h359" stroke="#b6e4ff" strokeOpacity=".6" />
+        <path d="M195 86h118M220 59h54" stroke="#82b8d8" strokeOpacity=".65" />
         <path d="M88 165c28-7 49-7 75 0m47 0c28-7 49-7 75 0m47 0c28-7 49-7 75 0"
-          stroke="#91b5a8" strokeOpacity=".38"
+          stroke="#91b5c8" strokeOpacity=".38"
         />
         <defs>
           <linearGradient id="hull" x1="258" x2="258" y1="111" y2="158" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#648a7b" />
-            <stop offset="1" stopColor="#253d38" />
+            <stop stopColor="#5a9ac0" />
+            <stop offset="1" stopColor="#193b50" />
           </linearGradient>
         </defs>
       </svg>
@@ -337,10 +337,11 @@ function App() {
       <header className="site-header">
         <a className="brand" href="#home" aria-label="Rehan Ratnaweera, home">
           <span className="brand-mark">R<span>.</span></span>
-          <span className="brand-name">REHAN R.<small>SOFTWARE ENGINEER</small></span>
+          <span className="brand-name">REHAN R.<small>SYSTEMS ENGINEER</small></span>
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#work">Selected work</a>
+          <a href="#impact">Impact</a>
           <a href="#approach">What I do</a>
           <a className="nav-contact" href="#contact">Let's talk <ArrowIcon diagonal /></a>
         </nav>
@@ -349,20 +350,20 @@ function App() {
       <main>
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
-            <div className="hero-kicker"><StatusIndicator /><span className="kicker-divider" /> PRODUCT / SYSTEMS / AI</div>
-            <h1>I build things<br />that <span>work in the<br className="mobile-break" /> real world.</span></h1>
+            <div className="hero-kicker"><StatusIndicator /><span className="kicker-divider" /> MARINE / SYSTEMS / SOFTWARE</div>
+            <h1>I engineer systems<br />that <span>work in the<br className="mobile-break" /> real world.</span></h1>
             <p className="hero-intro">
-              Digital products, production infrastructure, and applied AI.
-              Built end to end, with care for how every layer connects.
+              From digital switching aboard working boats to Linux infrastructure
+              and software, I build across the layers real operations depend on.
             </p>
             <div className="hero-actions">
               <a className="button-primary" href="#work">Explore selected work <ArrowIcon /></a>
               <a className="button-text" href="mailto:rehanratnaweera@gmail.com">Get in touch</a>
             </div>
             <div className="hero-proof">
-              <span><b>01</b> live customer-facing product</span>
-              <span><b>11</b> service stacks in production infrastructure</span>
-              <span><b>01</b> end-to-end voice AI system</span>
+              <span><b>10+</b> boats engineered</span>
+              <span><b>70+</b> endpoints monitored</span>
+              <span><b>~AED 1M</b> supplier savings</span>
             </div>
           </div>
           <div className="hero-visual" data-reveal>
@@ -388,14 +389,39 @@ function App() {
           </div>
         </section>
 
+        <section className="impact-section section-wrap" id="impact">
+          <div className="impact-heading" data-reveal>
+            <div className="section-kicker">PROVEN IN THE FIELD <span>— PRACTICAL ENGINEERING</span></div>
+            <h2>Built for real systems.<br /><span>Measured in real outcomes.</span></h2>
+          </div>
+          <div className="impact-grid">
+            <article className="impact-item" data-reveal>
+              <span className="impact-value">10<span>+</span></span>
+              <h3>Boats engineered</h3>
+              <p>Delivered marine digital-switching systems, including EB63 builds with 150+ circuits.</p>
+            </article>
+            <article className="impact-item" data-reveal>
+              <span className="impact-value">70<span>+</span></span>
+              <h3>Endpoints monitored</h3>
+              <p>Rolled out Wazuh XDR/SIEM and file-integrity monitoring across business endpoints.</p>
+            </article>
+            <article className="impact-item" data-reveal>
+              <span className="impact-value">~1M</span>
+              <h3>AED supplier savings</h3>
+              <p>Estimated savings over the past year through practical in-house engineering.</p>
+            </article>
+          </div>
+        </section>
+
         <section className="approach-section section-wrap" id="approach">
           <div className="approach-intro" data-reveal>
             <div className="section-kicker">THE THROUGH-LINE <span>— HOW I BUILD</span></div>
             <h2>Curiosity across<br />the <span>whole stack.</span></h2>
             <p>
-              I like understanding how the pieces fit together—from the first
-              screen someone sees to the services quietly making it work.
-              That's where the most interesting engineering happens.
+              My work spans marine automation, Linux systems, security, and
+              software. I like understanding how the pieces fit together—from
+              the first screen someone sees to the services quietly making it
+              work. That's where the most interesting engineering happens.
             </p>
           </div>
           <div className="focus-list">
